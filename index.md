@@ -3,7 +3,7 @@ title: Conch FF — Privacy Policy
 ---
 # Conch FF — Privacy Policy
 
-_Last updated: October 24, 2026_
+_Last updated: December 1, 2026_
 
 Conch FF ("the extension") is a browser extension that enhances the Sleeper
 fantasy football website with richer stats and a cleaner layout. It can also
@@ -237,13 +237,18 @@ about you.
 - **What is sent — clicks on the developer's own links:** when you follow a
   link from the extension to the Conch website or to the project's social
   account, the **fact of that click and which link it was**.
+- **What is sent, for one promotional banner:** which of its two versions
+  you were shown or closed. Which version you see depends on whether your
+  team is still in the playoff race, so this reveals that one fact about your
+  season. No league, team or player is named.
 - As with any web request, Google receives your IP address and may derive
   coarse location from it under Google's own policies; the extension itself
   sends no location data.
-- **What is never sent:** anything about your Sleeper account, your leagues,
-  your rosters, your matchups, the players you hold, page content, page
-  addresses, or your browsing anywhere outside the extension's own surfaces.
-  Analytics events contain no fantasy data at all. Every value is drawn from a
+- **What is never sent:** apart from the banner version described above,
+  nothing about your Sleeper account, your leagues, your rosters, your
+  matchups, the players you hold, page content, page addresses, or your
+  browsing anywhere outside the extension's own surfaces. Otherwise,
+  analytics events contain no fantasy data. Every value is drawn from a
   fixed list built into the extension, and anything not on that list is
   discarded before it is sent rather than passed along.
 - **Retention:** analytics data is retained for 14 months, then deleted.
@@ -289,7 +294,8 @@ You can clear all of it at any time by removing the extension.
 
 Nothing is sold or shared with advertisers or data brokers. Anonymous usage
 analytics (a random identifier, the extension version, the types of page
-viewed, and which Conch FF features were used — never any fantasy data) is
+viewed, and which Conch FF features were used, with no fantasy data beyond
+the one banner fact described above) is
 processed by Google Analytics on the developer's behalf, exactly as described
 above. Beyond that, the only party the extension communicates with
 outside the public APIs above is the developer-operated FF TV Guide service —
